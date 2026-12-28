@@ -16,10 +16,11 @@ and documentation, is proprietary software owned by Kiba Team.
 
 ## What the agent sends
 KibaAgent collects no usage data. It contacts our licence server for two things only: the activation and daily
-refresh of the free licence (install public key, app version, operating system name, a signed time), and a tamper
-report, once per finding, when the agent sees its own shipped files changed (the same identifiers, three counts and
-a hash of the changed paths; never file names or contents). Both stop when `licence-server.json` sets an empty
-`url`. The complete list of outbound requests is in `docs/PRIVACY.md`.
+refresh of the free licence (install public key, a one-way hash of the computer's id, app version, operating system
+name, a signed time), and a tamper report, once per finding, when the agent sees its own shipped files changed
+(install public key, app version, operating system name, a signed time, three counts and a hash of the changed paths;
+never file names or contents). Both stop when `licence-server.json` sets an empty `url`. The complete list of
+outbound requests is in `docs/PRIVACY.md`.
 
 ## 2. Third-Party Open-Source Components
 KibaAgent ships some open-source components and interoperates with others; each is governed by its own

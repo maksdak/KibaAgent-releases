@@ -40,7 +40,12 @@ automatic requests again on 2026-12-28.
 **Automatic (no click needed once the feature is set up):**
 1. Mail sync: IMAP on a timer for every account that has a host and a password or OAuth sign-in
    (`mediator/web.py` start-up, `mediator/mail_sync.py`).
-2. Your KibaChat bot (`https://chat.kibachat.app`), only when your `kibachat.json` says enabled.
+2. Your KibaChat bot (`https://chat.kibachat.app`), once this install is linked to your KibaChat account and until you switch the
+   bot off. If the KibaChat desktop app is installed on this computer and nothing is linked, the app asks KibaChat for a
+   sign-in code and opens its confirmation page in your browser, once; if KibaChat gives no code, it asks again at the next start.
+   Nothing is linked until you allow it there. The switch
+   "Show KibaChat offers" in Settings turns this off (`mediator/page2/kibachat.js`). Your messages to the bot, its answers and its
+   notices pass through the KibaChat server, which can read them: a chat with a bot is not end-to-end encrypted.
 3. The limits panel: while the page polls it, the app asks each cloud provider you connected that reports a
    balance or a limit, at that provider's own address and only if you set a key for it (cached 60 seconds,
    `mediator/usage_sources.py`), and reads the quota of a local coding-assistant subscription from
@@ -50,9 +55,11 @@ automatic requests again on 2026-12-28.
 5a. The licence: on the first start and then once a day the app asks our licence server
    (`https://mediamake.app/agent/licence`) for its free licence. `KIBA_LICENCE_SERVER` (an address, or `off`) or
    `licence-server.json` (an empty `url` = off) replace that address or turn the request off. It sends this install's
-   public key (the install ID is derived from it), the app version, the operating system name and a signed time;
-   no name, account, e-mail, project or usage data. The server keeps the install ID, the version, the OS, the
-   first and last time it was seen, and a keyed hash of the address it was asked from (the limit on new installs)
+   public key (the install ID is derived from it), the app version, the operating system name, a signed time
+   and a mark of this computer: a one-way hash of the id the operating system gave it, so that one computer is one
+   licence however often the app is installed on it; the id itself is not sent. No name, account, e-mail, project or
+   usage data. The server keeps the install ID, the computer mark, the version, the OS, the first and last time it
+   was seen, and a keyed hash of the address it was asked from (the limit on new installs)
    (`mediator/activation.py`, `licence_server/`). Turned off, the app makes no licence request.
 5b. The tamper report: only when the agent finds that its own shipped files differ from what was installed, it
    sends one report to the same licence server (`POST /v1/tamper`), once per finding; the same finding is not sent
