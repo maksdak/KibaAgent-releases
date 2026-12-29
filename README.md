@@ -42,6 +42,13 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.20** (2026-12-29)
+
+- Added: Help, the 11 how-to guides and the privacy text in every language of the app.
+- Fixed: button names that were half translated or wrong in some languages.
+- Fixed: the n8n guide called the title of a row a button.
+- Changed: after an update the app tells the licence server its new version at once, not up to a day later.
+
 **0.1.19** (2026-12-29)
 
 - Fixed: one lost connection no longer stops the KibaChat sign-in after you pressed "Allow" on the site.
