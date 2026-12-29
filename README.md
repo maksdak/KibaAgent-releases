@@ -42,6 +42,13 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.22** (2026-12-29)
+
+- Added: small updates. From the next version on, an update that changes little is downloaded in seconds and installed without restarting the app.
+- Added: the Overview of a project shows all of its work, also what was done in a terminal.
+- Changed: new versions are looked for every 15 minutes and when you return to the window.
+- Changed: the answers in the cards of "Waiting for you" take less room.
+
 **0.1.21** (2026-12-29)
 
 - Added: every card in "Waiting for you" has a cross that closes it, and an old card says when its work already looks done.
