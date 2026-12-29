@@ -40,6 +40,31 @@ reports and asks before it does anything important.
 
 [Open KibaChat](https://chat.kibachat.app)
 
+## What is new
+
+**0.1.19** (2026-12-29)
+
+- Fixed: one lost connection no longer stops the KibaChat sign-in after you pressed "Allow" on the site.
+- Fixed: "Download" of an update always takes the newest version.
+- Fixed: the likely cause of the window blinking while you drag it. If you still see it, please tell us.
+- Added: "A free model in 3 steps", a short guide in the first-run window and in Help, in every language of the app.
+
+**0.1.18** (2026-12-29)
+
+- Fixed: the notice about a new letter says who it is from.
+- Fixed: Stop ends a running command too.
+- Added: a new version shows its own window with one "Update" button.
+- Added: "Show me where": ask how to find something in the app, and it opens the place and marks it.
+- Added: the KibaChat bot sends a long answer as a file, and asks before it remembers a correction you sent from the phone.
+
+**0.1.17** (2026-12-28)
+
+- Fixed: signing in with KibaChat, which did not work in 0.1.16, and the commands in the bot's menu.
+- Added: your agent's bot starts by itself in KibaChat after the sign-in.
+- Changed: one licence is one computer; a reinstall on the same computer stays the same licence.
+
+All versions: [releases](https://github.com/maksdak/KibaAgent-releases/releases).
+
 ## Install
 
 1. Open the [latest release](https://github.com/maksdak/KibaAgent-releases/releases/latest).
