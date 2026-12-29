@@ -42,6 +42,15 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.21** (2026-12-29)
+
+- Added: every card in "Waiting for you" has a cross that closes it, and an old card says when its work already looks done.
+- Added: the project page and Home show work on the project that goes on in another program.
+- Added: the description of a project is shown in the language of the app.
+- Fixed: every project keeps its own Brain, Hands and models; some screens showed and changed the choice of all projects instead.
+- Fixed: "compact" on Home always failed.
+- Fixed: with "local only", cloud models that Ollama passes on to the internet no longer count as models of this computer.
+
 **0.1.20** (2026-12-29)
 
 - Added: Help, the 11 how-to guides and the privacy text in every language of the app.
