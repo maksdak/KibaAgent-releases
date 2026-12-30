@@ -6,7 +6,7 @@
 Projects, chats, code, notes, mail and automations in one window, with local models and tools you install by a link.
 
 [Download for Windows](https://github.com/maksdak/KibaAgent-releases/releases/latest) ·
-macOS: planned ·
+[Download for Mac (Apple silicon), 0.1.23](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.23) ·
 [Talk to us in KibaChat](https://chat.kibachat.app)
 
 </div>
@@ -44,6 +44,7 @@ reports and asks before it does anything important.
 
 **0.1.23** (2026-12-30)
 
+- Added: the first version for Mac with Apple silicon.
 - Added: a winter background behind the window's glass, with a switch in Settings, Appearance.
 - Added: an empty Project tab offers to open a project or start a new one.
 - Changed: the answers of a question card are one compact bar.
@@ -106,7 +107,11 @@ All versions: [releases](https://github.com/maksdak/KibaAgent-releases/releases)
    **More info**, then **Run anyway**, only if you downloaded it from this page.
 4. On the first start choose a model: a subscription you already have, an API key, or a local model on your computer.
 
-Requirements: Windows 10 or 11, 64-bit. A macOS version is planned.
+**On a Mac:** download `KibaAgent-0.1.23-arm64.dmg` from [version 0.1.23](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.23),
+open it and drag KibaAgent to Applications. It is signed and notarized by Apple. This is the first Mac version and little
+tested; it does not update itself yet, so new versions are downloaded here.
+
+Requirements: Windows 10 or 11, 64-bit, or a Mac with Apple silicon (M1 or later). There is no version for Intel Macs.
 
 ## Your data stays yours
 
