@@ -6,7 +6,7 @@
 Projects, chats, code, notes, mail and automations in one window, with local models and tools you install by a link.
 
 [Download for Windows](https://github.com/maksdak/KibaAgent-releases/releases/latest) ·
-[Download for Mac (Apple silicon), 0.1.23](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.23) ·
+[Download for Mac (Apple silicon), 0.1.24](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.24) ·
 [Talk to us in KibaChat](https://chat.kibachat.app)
 
 </div>
@@ -24,6 +24,7 @@ Projects, chats, code, notes, mail and automations in one window, with local mod
 - **Mail and documents.** Your mailboxes and documents next to the work they belong to.
 - **Automations.** Agents and tools can become n8n automations for your project.
 - **Install by link.** Paste a link to a local model or a tool from GitHub or a model hub; it installs into its own folder and never touches the app's code.
+- **Work together.** Invite up to 10 people to a project by a link, with a role and rights for every folder and a chat of your own. The files live on the members' computers and travel encrypted.
 - **From your phone.** Talk to your agent through the KibaChat bot when you are away from your desk.
 
 | Code | Calendar | Automations |
@@ -41,6 +42,17 @@ reports and asks before it does anything important.
 [Open KibaChat](https://chat.kibachat.app)
 
 ## What is new
+
+**0.1.24** (2026-12-30)
+
+- Added: shared projects. Invite up to 10 people to a project by a link; each has a role and rights for every folder, and a folder can be closed to some of them. The files live on the members' own computers and travel encrypted; the members have a chat of their own.
+- Added: every project keeps its records complete and in order: what is planned, what is done, which bugs are open and which are fixed.
+- Changed: the winter background is fainter, so the text over it is easy to read.
+- Changed: the menu of limits in the Project tab is clearer, and the Agent button counts what waits in the place you are in.
+- Fixed: the built-in Hands work with every model you connected.
+- Fixed: the KibaChat bot no longer stays "busy", and says so when it cannot read something you sent.
+- Fixed: renaming, moving, deleting and undoing files is safer.
+- Fixed: the installer closes only KibaAgent, never a program with a similar name.
 
 **0.1.23** (2026-12-30)
 
@@ -107,8 +119,8 @@ All versions: [releases](https://github.com/maksdak/KibaAgent-releases/releases)
    **More info**, then **Run anyway**, only if you downloaded it from this page.
 4. On the first start choose a model: a subscription you already have, an API key, or a local model on your computer.
 
-**On a Mac:** download `KibaAgent-0.1.23-arm64.dmg` from [version 0.1.23](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.23),
-open it and drag KibaAgent to Applications. It is signed and notarized by Apple. This is the first Mac version and little
+**On a Mac:** download `KibaAgent-0.1.24-arm64.dmg` from [version 0.1.24](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.24),
+open it and drag KibaAgent to Applications. It is signed and notarized by Apple. The Mac version is new and little
 tested; it does not update itself yet, so new versions are downloaded here.
 
 Requirements: Windows 10 or 11, 64-bit, or a Mac with Apple silicon (M1 or later). There is no version for Intel Macs.
@@ -118,6 +130,7 @@ Requirements: Windows 10 or 11, 64-bit, or a Mac with Apple silicon (M1 or later
 KibaAgent runs on your computer. Your projects, notes and mail stay on it; they go to a model or a service only when
 you connect one yourself. The app collects no usage data. It contacts our server to activate and refresh its free
 licence, to look for updates, and to report if its own program files were changed (never file names or contents).
+If you share a project, its changes pass through our server encrypted, and the server cannot read them.
 The complete list of requests is in [PRIVACY](docs/PRIVACY.md).
 
 ## Questions and problems

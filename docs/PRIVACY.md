@@ -35,7 +35,7 @@ tool result. The chat itself may still contain information you supplied.
 
 ## 4. Outbound network requests — the complete list
 No request carries analytics or usage data about you. Checked against the code on 2026-12-14, the
-automatic requests again on 2026-12-29.
+automatic requests again on 2026-12-30.
 
 **Automatic (no click needed once the feature is set up):**
 1. Mail sync: IMAP on a timer for every account that has a host and a password or OAuth sign-in
@@ -76,6 +76,14 @@ automatic requests again on 2026-12-29.
    local models (`mediator/starter_models.py`). The directory of models (`models.dev`) is read again when the kept
    copy is more than a day old and the model picker needs it.
 5e. Automations and reminders you created run at the times you set and make the requests you put into them.
+5f. Shared projects: only after you share a project or join one by an invitation. While the app is open it then
+   exchanges that project's changes, files and chat with the other members through our server
+   (`https://mediamake.app/agent/team`). Everything is encrypted on your computer before it is sent: the server cannot
+   read file names, file contents, the chat, the project's name or the members' names, and it does not have the keys.
+   It sees and keeps an ID of the shared project, the members' public keys and roles, sizes and times, and its usual
+   log of requests with the address a request came from. A change is deleted from the server once every member has
+   received it, after 30 days at the latest; pieces of files after 14 days. The files themselves are on the members'
+   computers. Without a shared project there is no such request (`mediator/teams.py`, `team_server/`).
 
 **Model and tool requests**
 
