@@ -42,6 +42,16 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.23** (2026-12-30)
+
+- Added: a winter background behind the window's glass, with a switch in Settings, Appearance.
+- Added: an empty Project tab offers to open a project or start a new one.
+- Changed: the answers of a question card are one compact bar.
+- Changed: old cards in "Waiting for you" fold by themselves into "Perhaps outdated" when their work was already done elsewhere.
+- Fixed: the Programs page goes by the Hands chosen for the open project, not by the common choice.
+- Fixed: programs you install while the app is open are found without starting it again.
+- Fixed: moving and saving files is safer: a move to another drive checks every file before the original is removed.
+
 **0.1.22** (2026-12-29)
 
 - Added: small updates. From the next version on, an update that changes little is downloaded in seconds and installed without restarting the app.

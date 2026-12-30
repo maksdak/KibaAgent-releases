@@ -35,7 +35,7 @@ tool result. The chat itself may still contain information you supplied.
 
 ## 4. Outbound network requests — the complete list
 No request carries analytics or usage data about you. Checked against the code on 2026-12-14, the
-automatic requests again on 2026-12-28.
+automatic requests again on 2026-12-29.
 
 **Automatic (no click needed once the feature is set up):**
 1. Mail sync: IMAP on a timer for every account that has a host and a password or OAuth sign-in
@@ -52,7 +52,7 @@ automatic requests again on 2026-12-28.
    its vendor if that subscription's sign-in token exists in your user profile (cached 90 s) (`mediator/dash.py`).
 4. A briefing reminder fetches the weather from Open-Meteo when it fires (`mediator/web.py` briefing text).
 5. A map card in the chat loads map tiles from `tile.openstreetmap.org` when it is drawn (`mediator/page/page.js`).
-5a. The licence: on the first start and then once a day the app asks our licence server
+5a. The licence: on the first start, then once a day and once right after an update the app asks our licence server
    (`https://mediamake.app/agent/licence`) for its free licence. `KIBA_LICENCE_SERVER` (an address, or `off`) or
    `licence-server.json` (an empty `url` = off) replace that address or turn the request off. It sends this install's
    public key (the install ID is derived from it), the app version, the operating system name, a signed time
@@ -97,7 +97,7 @@ automatic requests again on 2026-12-28.
 11. Installs you start: Ollama, Hugging Face, npm, PyPI and GitHub release downloads.
 12. Cloning a public GitHub repository you name.
 13. An n8n or MCP server at the address you entered.
-14. Update check: in the installed app, a check shortly after it starts and every 6 hours, plus Check now and
+14. Update check: in the installed app, a check shortly after it starts and every 15 minutes, plus Check now and
    Download on the Updates card, ask the update address that is set (`https://mediamake.app/agent/updates/` built in; `KIBA_UPDATE_FEED` or `update-feed.json` replace it, `off`
    or an empty `url` turn it off); each request carries this install's licence when it has one
    (`app/updater.js`).
