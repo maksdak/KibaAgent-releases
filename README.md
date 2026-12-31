@@ -43,6 +43,12 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.27** (2026-12-31, Windows)
+
+- Added: KibaAgent finds your files by name on every drive of your computer, and says so when a search did not reach everything.
+- Added: it can tell which programs are installed, what starts together with Windows, and how your printers and network are set up.
+- Fixed: when the coding model you chose is gone, KibaAgent takes a working one by itself and says so in the chat.
+
 **0.1.26** (2026-12-31, Windows)
 
 - Added: KibaAgent looks for local models on every drive of your computer, in more formats, and sees model servers that already run. A model it can start runs from where it lies, after your yes; one it cannot start is listed with the reason.
