@@ -43,6 +43,13 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.25** (2026-12-31, Windows)
+
+- Added: "Share this project" on Home and in the head of a project, so the people you work with are one press away.
+- Changed: models are chosen once, for the whole agent. A model you picked works in every project, whether it runs on your computer, by a key or by a subscription.
+- Fixed: a chosen model is no longer lost when Windows holds the settings file for a moment.
+- Fixed: a finished run of the Hands opens in the Code tab.
+
 **0.1.24** (2026-12-30)
 
 - Added: shared projects. Invite up to 10 people to a project by a link; each has a role and rights for every folder, and a folder can be closed to some of them. The files live on the members' own computers and travel encrypted; the members have a chat of their own.
