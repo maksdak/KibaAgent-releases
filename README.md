@@ -6,7 +6,7 @@
 Projects, chats, code, notes, mail and automations in one window, with local models and tools you install by a link.
 
 [Download for Windows](https://github.com/maksdak/KibaAgent-releases/releases/latest) ·
-[Download for Mac (Apple silicon), 0.1.24](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.24) ·
+[Download for Mac (Apple silicon)](https://github.com/maksdak/KibaAgent-releases/releases/latest) ·
 [Talk to us in KibaChat](https://chat.kibachat.app)
 
 </div>
@@ -42,6 +42,18 @@ reports and asks before it does anything important.
 [Open KibaChat](https://chat.kibachat.app)
 
 ## What is new
+
+**0.1.28** (2026-12-31, Windows and Mac with Apple silicon)
+
+- Added: a board for a shared project: its parts, who works on which one, notes and links, seen by everyone in the project.
+- Added: a person who joins later gets the earlier chat and the board of the project.
+- Added: one ID for you in every team, and an invitation made for one person only.
+- Added: a folder of a shared project can stay on your computer only.
+- Added: ask the agent to add a website with events or a calendar feed, and it goes into your calendar. It asks you before removing one.
+- Fixed: in Mail the agent has its own conversation again, with the message field in sight.
+- Fixed: the licence is shown in Settings only, not in the menu.
+- Fixed: the head of a project fits the window in every language.
+- Added on the Mac: KibaAgent offers new versions and installs them itself.
 
 **0.1.27** (2026-12-31, Windows)
 
@@ -138,9 +150,10 @@ All versions: [releases](https://github.com/maksdak/KibaAgent-releases/releases)
    **More info**, then **Run anyway**, only if you downloaded it from this page.
 4. On the first start choose a model: a subscription you already have, an API key, or a local model on your computer.
 
-**On a Mac:** download `KibaAgent-0.1.24-arm64.dmg` from [version 0.1.24](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.24),
+**On a Mac:** download `KibaAgent-<version>-arm64.dmg` from the [latest release](https://github.com/maksdak/KibaAgent-releases/releases/latest),
 open it and drag KibaAgent to Applications. It is signed and notarized by Apple. The Mac version is new and little
-tested; it does not update itself yet, so new versions are downloaded here.
+tested. It offers new versions by itself; if you still have 0.1.24 and its restart does not finish, quit KibaAgent once from its
+menu bar icon and the new version installs.
 
 Requirements: Windows 10 or 11, 64-bit, or a Mac with Apple silicon (M1 or later). There is no version for Intel Macs.
 
