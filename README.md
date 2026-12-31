@@ -43,6 +43,12 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.26** (2026-12-31, Windows)
+
+- Added: KibaAgent looks for local models on every drive of your computer, in more formats, and sees model servers that already run. A model it can start runs from where it lies, after your yes; one it cannot start is listed with the reason.
+- Fixed: when something is refused, a translated page now tells the reason instead of "Something went wrong".
+- Fixed: the agent's list of upcoming events no longer stops at the end of the month.
+
 **0.1.25** (2026-12-31, Windows)
 
 - Added: "Share this project" on Home and in the head of a project, so the people you work with are one press away.
