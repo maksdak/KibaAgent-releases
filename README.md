@@ -6,7 +6,7 @@
 Projects, chats, code, notes, mail and automations in one window, with local models and tools you install by a link.
 
 [Download for Windows](https://github.com/maksdak/KibaAgent-releases/releases/latest) ·
-[Download for Mac (Apple silicon)](https://github.com/maksdak/KibaAgent-releases/releases/latest) ·
+[Download for Mac (Apple silicon)](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.29) ·
 [Talk to us in KibaChat](https://chat.kibachat.app)
 
 </div>
@@ -42,6 +42,12 @@ reports and asks before it does anything important.
 [Open KibaChat](https://chat.kibachat.app)
 
 ## What is new
+
+**0.1.30** (2027-01-01, Windows)
+
+- Added: models that other programs on your computer already hold are offered to the Brain and the Hands, and start when you choose them.
+- Fixed: the Hands reach the models you connected in the installed app.
+- Fixed: a stopped local model server is named at once when the Hands start.
 
 **0.1.29** (2027-01-01, Windows and Mac with Apple silicon)
 
@@ -157,7 +163,7 @@ All versions: [releases](https://github.com/maksdak/KibaAgent-releases/releases)
    **More info**, then **Run anyway**, only if you downloaded it from this page.
 4. On the first start choose a model: a subscription you already have, an API key, or a local model on your computer.
 
-**On a Mac:** download `KibaAgent-<version>-arm64.dmg` from the [latest release](https://github.com/maksdak/KibaAgent-releases/releases/latest),
+**On a Mac:** download `KibaAgent-0.1.29-arm64.dmg` from the [release 0.1.29](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.29),
 open it and drag KibaAgent to Applications. It is signed and notarized by Apple. The Mac version is new and little
 tested. It offers new versions by itself; if you still have 0.1.24 and its restart does not finish, quit KibaAgent once from its
 menu bar icon and the new version installs.
