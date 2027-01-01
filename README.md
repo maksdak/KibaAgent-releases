@@ -43,6 +43,13 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.29** (2027-01-01, Windows and Mac with Apple silicon)
+
+- Changed: work in a project no longer starts by itself. The Autopilot is off until you turn it on.
+- Fixed: Stop is final. Work you stopped starts again only when you say so.
+- Fixed: the Hands offer only models that can run on your computer.
+- Fixed on the Mac: the restart of an update ends by itself.
+
 **0.1.28** (2026-12-31, Windows and Mac with Apple silicon)
 
 - Added: a board for a shared project: its parts, who works on which one, notes and links, seen by everyone in the project.
