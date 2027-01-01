@@ -43,6 +43,13 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.31** (2027-01-01, Windows)
+
+- Fixed: the side chat sends your message from every tab, and on a running task it talks about that task's project.
+- Fixed: the Hands no longer stop on a step that truthfully found nothing to change.
+- Changed: the Brain is told to say a warning once, not in every answer.
+- Changed: the line of what is running has an eye, not a play sign: it opens the work to watch.
+
 **0.1.30** (2027-01-01, Windows)
 
 - Added: models that other programs on your computer already hold are offered to the Brain and the Hands, and start when you choose them.
