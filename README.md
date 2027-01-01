@@ -43,6 +43,17 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.33** (2027-01-01, Windows)
+
+- Mail is easier to read in both themes. Folder names, subjects, previews, addresses and attachments have stronger contrast. Plain-text messages use larger type, and unread subjects are bold.
+- Fixed a Windows startup failure in the optional Ghidra integration on high-memory PCs. The Java runtime now has room to start within the per-process limit.
+
+**0.1.32** (2027-01-01, Windows)
+
+- Projects remember their own model choices, routing and backups.
+- Improved project creation, folder favorites, message layout and progress colors.
+- Added optional static analysis for trusted test builds.
+
 **0.1.31** (2027-01-01, Windows)
 
 - Fixed: the side chat sends your message from every tab, and on a running task it talks about that task's project.
