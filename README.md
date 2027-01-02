@@ -6,7 +6,7 @@
 Projects, chats, code, notes, mail and automations in one window, with local models and tools you install by a link.
 
 [Download for Windows](https://github.com/maksdak/KibaAgent-releases/releases/latest) ·
-[Download for Mac (Apple silicon)](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.34) ·
+[Download for Mac (Apple silicon)](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.37) ·
 [Talk to us in KibaChat](https://chat.kibachat.app)
 
 </div>
@@ -42,6 +42,16 @@ reports and asks before it does anything important.
 [Open KibaChat](https://chat.kibachat.app)
 
 ## What is new
+
+**0.1.37** (2027-01-02, Windows and Mac)
+
+- The Autopilot no longer asks at every step of an older item: an item with steps that are not code goes back to the Brain, which plans it again and carries it through.
+- Background reading and summaries use only the models you chose. A paid key is no longer spent when the Brain and the Hands run on local models.
+- The Brain closes items that are out of date by itself.
+- Harmless looks at files, folders and logs are no longer refused, and the check behind them is stricter about commands that only look harmless.
+- A file another program holds for a moment no longer stops the whole queue.
+- The winter background is off until you turn it on.
+- The Mac version also gets everything from 0.1.35 and 0.1.36.
 
 **0.1.36** (2027-01-02, Windows)
 
@@ -203,7 +213,7 @@ All versions: [releases](https://github.com/maksdak/KibaAgent-releases/releases)
    **More info**, then **Run anyway**, only if you downloaded it from this page.
 4. On the first start choose a model: a subscription you already have, an API key, or a local model on your computer.
 
-**On a Mac:** download `KibaAgent-0.1.34-arm64.dmg` from the [release 0.1.34](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.34),
+**On a Mac:** download `KibaAgent-0.1.37-arm64.dmg` from the [release 0.1.37](https://github.com/maksdak/KibaAgent-releases/releases/tag/v0.1.37),
 open it and drag KibaAgent to Applications. It is signed and notarized by Apple. The Mac version is new and little
 tested. It offers new versions by itself; if you still have 0.1.24 and its restart does not finish, quit KibaAgent once from its
 menu bar icon and the new version installs.
