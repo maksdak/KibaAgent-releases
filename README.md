@@ -43,6 +43,18 @@ reports and asks before it does anything important.
 
 ## What is new
 
+**0.1.36** (2027-01-02, Windows)
+
+- With the Autopilot on, the Brain asks what it needs to know, shows you the plan and takes one yes. The same work no longer raises a second card.
+- Questions from the coding agent go to the Brain first. You are called only when the answer is yours to give.
+- Under the Autopilot, an item's own tests run by themselves. If a check needs your trust, giving it later resumes the work, and a result nobody checked is said to be unchecked.
+- When an item is ready, tell the Brain to put it in: it copies the changes into the project and closes the item.
+- Harmless looks at files and logs no longer ask for permission.
+- Finished branches are joined after one yes; a conflict between them becomes a task.
+- Lists that failed to load with "server unavailable" are now asked for again by themselves.
+- The Brain no longer suggests installing models you did not ask for.
+- Less processor use when a project has many finished logs.
+
 **0.1.35** (2027-01-01, Windows)
 
 - A local model chosen for the Hands now starts by itself when the Brain hands over work, even when its own server is switched off. The first time, KibaAgent asks you to confirm the program it will run.
